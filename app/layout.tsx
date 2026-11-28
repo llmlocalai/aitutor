@@ -41,6 +41,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="site-foot">
           <div className="wrap"><T v={ui.footer} /></div>
         </footer>
+        {/* Vercel Web Analytics: page views only, served from this site's own /_vercel path. */}
+        <script defer src="/_vercel/insights/script.js" />
       </body>
     </html>
   );
